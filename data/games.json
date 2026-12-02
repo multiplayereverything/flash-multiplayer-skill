@@ -169,7 +169,7 @@
       "flash_player": "untested",
       "release": "flash-games 924bd92: games/intrusion2/Intrusion2_online.swf, Ruffle Together 1.0.3.9+",
       "writeup": "games/intrusion-2.md",
-      "tested_on": "not stated"
+      "tested_on": "1.0.3.9"
     },
     {
       "id": "stealthassassin",
