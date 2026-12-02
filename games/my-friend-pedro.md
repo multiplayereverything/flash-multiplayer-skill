@@ -40,6 +40,7 @@ Proven, all on one PC:
 - Lab replay, 2 players, to the credits: with god mode and teleports to each level's real exit trigger.
 
 Not proven:
+- Anything on Ruffle Together 1.0.8 (today's minimum): every test so far ran on 1.0.6.
 - 3-4 players.
 - The relay.
 - A leave test.
