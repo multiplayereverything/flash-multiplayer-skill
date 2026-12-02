@@ -32,7 +32,8 @@ Tom Fulp and Dan Paladin's single-player beat 'em up, AS2 SWF 6, 45 fps.
   clips at depth 1041000+ are read with `COOP_DESCRIBE_AT`. Lab build variants force options, because replays never
   pass `--coop-option`. The host's mouse in a screen corner triggers lab-only actions. A coop-lab copy adds
   `--option` and `--leave-after`.
-- **Not proven:** no two-window run of the mod itself (Ruffle Together's own session ran 2 real windows up to the
+- **Not proven:** anything on Ruffle Together 1.0.8 (today's minimum; tested up to 1.0.3.8, no changes or runs since
+  1.5). No two-window run of the mod itself (Ruffle Together's own session ran 2 real windows up to the
   park), no two-PC game, Flash Player untested.
 - **Limits:** enemy health and kill goals are the original's, so 4 players clear levels faster.
 

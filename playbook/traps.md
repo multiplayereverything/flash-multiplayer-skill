@@ -30,7 +30,8 @@ Each one cost a real mod time. The mod it came from is in brackets.
   and resolves to the root. Frames keep running and nothing is logged, but `_root._currentframe` reads 0. Headless runs and
   replays pass straight through, because that unload runs as a future that their `NullNavigatorBackend` drops (true of
   any `loadMovie`/`unloadMovie` bug, so test those in real windows). Search your game for
-  `unloadMovie` and guard it with `if(this._name != undefined)`. Fixed in Ruffle Together 1.0.8; keep the guard while
+  `unloadMovie` and guard it with `if(this._name != undefined)` (a grep of 22 games' exports for `unloadMovie(this)` found
+  it only here, so the check is cheap). Fixed in Ruffle Together 1.0.8; keep the guard while
   players may run older builds. [Electricman 2 HS]
 
 - An AS2 variable is found before a child clip of the same name. Setting `_root.playerL = otherHero` (or
@@ -458,8 +459,10 @@ Each one cost a real mod time. The mod it came from is in brackets.
 ### Labs
 - ruffle-coop's coop-lab `lab.py` (as of 2026-11-11): a relative `--exe` prints nothing with exit code 0 (pass an
   absolute path and count the `COOP RESULT` lines); it passes no `--save-directory`, so give each player a temp one
-  (and a `--cache-directory`); its local relay allows 4 players (the real one 8); its timeout is too short for 5-6
-  players and it drops all output on timeout; it has no `--leave-after`, and patched copies that add one wait only 60 s
+  (and a `--cache-directory`); its local relay's games.json sets `max_players` 4 (the real one 8), so friends 5+ get "Room XXXXX
+  is full" and the rest wait for the timeout, which looks like a hang; its fixed timeout (`frames/25 + 120`) is too
+  short for 5-6 headless copies of a big SWF (scale it with the player count), and on `TimeoutExpired` it drops every
+  player's output (catch it and print what each said); it has no `--leave-after`, and patched copies that add one wait only 60 s
   for the host after the kill (a 2-player leave over 3600 frames timed out: use 2700). Without editing it: import it, patch
   `player()` or `subprocess.Popen` to add the flags, strip your own flags from `sys.argv` before its `main()` builds
   the parser; or pass `--exe` a `.cmd` wrapper that adds `--save-directory <temp> %*`.
@@ -552,8 +555,9 @@ Each one cost a real mod time. The mod it came from is in brackets.
 - A bot that stalls isn't always the bot: of seven stalls, four were the bot, two mod bugs, one the game's dead end.
   Dump what the game still counts (enemies, objectives) before blaming either. [Madness]
 - Long replays on a shared PC fail with "memory allocation ... failed", and overlapping labs once ended in a power
-  loss. Before each lab step wait until `FreeVirtualMemory` is 15 GB+ and fewer than 6 Ruffle processes run, and
-  don't trust logs from a run a crash cut off. [Electricman 2 HS, Madness, Duck Life 4, The Skullkid]
+  loss. Before each lab step wait until system-wide `FreeVirtualMemory` is 15 GB+ and fewer than 6 Ruffle processes
+  run; counting Ruffle processes alone isn't enough (the PC once had 3.5 GB free with none running, from other Claude
+  sessions, a DAW and a game). Don't trust logs from a run a crash cut off. [Electricman 2 HS, Madness, Duck Life 4, The Skullkid]
 - A download behind a bot check (webdesignmuseum.org blocks curl): get it from a copy the user saved or from the Internet Archive snapshot; don't work around the
   check. Check the header (`CWS`/`FWS`) before trusting a download (the blocked URL answers with 4.5 KB of HTML), then
   record its SHA-256. [The Skullkid, Run 2, Flash Chess, Portal]

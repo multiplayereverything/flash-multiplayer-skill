@@ -7,7 +7,8 @@
 | Sync | Ruffle Together lockstep (1.0.6+): no netcode in the SWF; `--coop-keys smileys-war`; every player's mouse, camera and HUD through the co-op API |
 | Build | 3 new DoAction tags compiled by FFDec (`InsertAction`) at the end of 3 main-timeline frames; every original tag byte-for-byte (checked by the build) |
 | Release | flash-games f5a0aea, `SmileysWar_online.swf` (sha256 acdf7856...353a); tested only on Ruffle Together 1.0.6, not 1.0.7 or 1.0.8 |
-| QA | lab-3p+: `--coop-replay` twice with jitter, solo = original fingerprint check, coop-lab 2/3/4 players relay + direct, a mid-match leave, windows_lab; never played between two real PCs |
+| Ruffle Together 1.0.8 | the unchanged release passes every sync check on 1.0.8 (Ruffle Together commit 3d7c62d): 1 human matches the original except where the HUMANS button shows; replays of 4 humans + 2 bots and of a leave takeover identical twice with jitter; P2's mouse shots hit P1 under `coop.camera`; 2/3/4-player sessions relay and direct, `desync_at=none`; a friend killed mid-match with 4 players, the other 3 play on; two real windows, each with its own camera and HUD, in sync. windows_lab's late-frame limit (3) fails: 7-13 late frames against the untouched original's 3-4 under the same load, all in the first 10-25 s (menus, map load), none after, no desync; the cause is probably the mod's match-start setup, not proven |
+| QA | lab-3p+: `--coop-replay` twice with jitter, solo = original fingerprint check, coop-lab 2/3/4 players relay + direct, a mid-match leave, windows_lab; never played between two real PCs; no person has tried it on a real keyboard, mouse or controller; Flash Player untested |
 
 ## The game
 Side-view platform shooter: smileys walk (A/D), jump (W), aim and fire with the mouse, 9 weapons (1-9 or wheel),

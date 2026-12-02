@@ -34,6 +34,10 @@ download link and a notice. Starter kit: `modsinfo/` (file format, a template mo
   version); `tools/update-catalog.ps1` copies them into `catalog.json` `settings`. Format: the launcher's CONFIG.md,
   "Game settings". The SWF reads each with `coop.option(name)` once at boot; any other value means the default.
   [Territory War, Dad 'n Me]
+- **Ruffle Together version floor:** a mods-info record's `flash.ruffle` is a real floor: a launcher-installed Ruffle
+  Together below it gets an update offer instead of Play or Host. A copy the launcher didn't install has no version tag
+  and is let through. `mods/ruffle-coop.json` `min_version` is not read by the launcher. Give every record a floor,
+  or players sit on old builds that can't join the host.
 - **Updates don't reach existing installs (as of 2026-11-11):** the Rust launcher decides a file is outdated from a
   saved `catalog.json` that nothing writes, so players who already have a game keep the old bytes and can't join a
   host on the new release. Until that's fixed, tell players in the release notes to delete the file and download it

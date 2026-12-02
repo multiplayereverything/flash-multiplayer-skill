@@ -15,7 +15,8 @@
       "qa": "lab-2p",
       "flash_player": "untested",
       "release": "flash-games 5c7784c: games/badicecream/BadIceCream_online.swf, --coop-keys bad-ice-cream, tested on Ruffle Together 1.0.3.5",
-      "writeup": "games/bad-ice-cream.md"
+      "writeup": "games/bad-ice-cream.md",
+      "tested_on": "1.0.3.5"
     },
     {
       "id": "sh2",
@@ -31,7 +32,8 @@
       "qa": "lab-3p+",
       "flash_player": "dropped",
       "release": "flash-games 4c01013 (2.1): games/stealthhunter2, --coop-keys stealth-hunter-2, Ruffle Together 1.0.3.7+",
-      "writeup": "games/stealth-hunter-2.md"
+      "writeup": "games/stealth-hunter-2.md",
+      "tested_on": "1.0.3.7"
     },
     {
       "id": "gm2",
@@ -47,7 +49,8 @@
       "qa": "lab-3p+",
       "flash_player": "partial",
       "release": "flash-games 5fe43fe: games/gunmayhem2/gunmayhem2_online.swf, tested on Ruffle Together 1.0.3.5",
-      "writeup": "games/gun-mayhem-2.md"
+      "writeup": "games/gun-mayhem-2.md",
+      "tested_on": "1.0.3.5"
     },
     {
       "id": "airbattle",
@@ -63,7 +66,8 @@
       "qa": "lab-3p+",
       "flash_player": "works (lab: host and 3 windows)",
       "release": "flash-games 90f9eda: games/airbattle/AirBattle_online.swf, --coop-keys air-battle, tested on Ruffle Together 1.0.3.7",
-      "writeup": "games/air-battle.md"
+      "writeup": "games/air-battle.md",
+      "tested_on": "1.0.3.7"
     },
     {
       "id": "tw",
@@ -79,7 +83,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games f525b54 (2.3) + de7deb6 (launcher setting): games/territorywar, --coop-keys territory-war, Ruffle Together 1.0.3.7+",
-      "writeup": "games/territory-war.md"
+      "writeup": "games/territory-war.md",
+      "tested_on": "1.0.3.8"
     },
     {
       "id": "bowman",
@@ -95,7 +100,8 @@
       "qa": "lab-2p",
       "flash_player": "not possible (SWF 6)",
       "release": "flash-games edcc204 (2.0): games/bowman/BowMan_online.swf, tested on Ruffle Together 1.0.3.6",
-      "writeup": "games/bow-man.md"
+      "writeup": "games/bow-man.md",
+      "tested_on": "1.0.3.6"
     },
     {
       "id": "ucb",
@@ -111,7 +117,8 @@
       "qa": "lab-3p+",
       "flash_player": "not possible (SWF 6)",
       "release": "flash-games 5d8945e (2.1): games/ultimatecrabbattle/UltimateCrabBattle_online.swf, --coop-keys ultimate-crab-battle, Ruffle Together 1.0.3.8",
-      "writeup": "games/ultimate-crab-battle.md"
+      "writeup": "games/ultimate-crab-battle.md",
+      "tested_on": "1.0.3.8"
     },
     {
       "id": "raftwars",
@@ -127,7 +134,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 6512f82 (1.3): games/raftwars, --coop-keys gun-mayhem-2, tested on Ruffle Together 1.0.4",
-      "writeup": "games/raft-wars.md"
+      "writeup": "games/raft-wars.md",
+      "tested_on": "1.0.4"
     },
     {
       "id": "intrusion",
@@ -143,7 +151,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 64b185f: games/intrusion, Ruffle Together 1.0.3.9+",
-      "writeup": "games/intrusion.md"
+      "writeup": "games/intrusion.md",
+      "tested_on": "1.0.3.9"
     },
     {
       "id": "intrusion2",
@@ -159,7 +168,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 924bd92: games/intrusion2/Intrusion2_online.swf, Ruffle Together 1.0.3.9+",
-      "writeup": "games/intrusion-2.md"
+      "writeup": "games/intrusion-2.md",
+      "tested_on": "not stated"
     },
     {
       "id": "stealthassassin",
@@ -175,7 +185,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games a26c0ce: games/stealthassassin/StealthAssassin_online.swf, --coop-keys stealth-assassin, tested on Ruffle Together 1.0.6",
-      "writeup": "games/stealth-assassin.md"
+      "writeup": "games/stealth-assassin.md",
+      "tested_on": "1.0.6"
     },
     {
       "id": "ua1",
@@ -191,7 +202,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games: games/ultimateassassin1/UltimateAssassin1_online.swf",
-      "writeup": "games/ultimate-assassin.md"
+      "writeup": "games/ultimate-assassin.md",
+      "tested_on": "relay mod"
     },
     {
       "id": "ua2",
@@ -207,7 +219,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games: games/ultimateassassin2/UltimateAssassin2_online.swf",
-      "writeup": "games/ultimate-assassin.md"
+      "writeup": "games/ultimate-assassin.md",
+      "tested_on": "relay mod"
     },
     {
       "id": "ua3",
@@ -223,7 +236,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games: games/ultimateassassin3/UltimateAssassin3_online.swf",
-      "writeup": "games/ultimate-assassin.md"
+      "writeup": "games/ultimate-assassin.md",
+      "tested_on": "relay mod"
     },
     {
       "id": "smileyswar",
@@ -238,8 +252,9 @@
       "status": "released",
       "qa": "lab-3p+",
       "flash_player": "untested",
-      "release": "flash-games f5a0aea: games/smileyswar/SmileysWar_online.swf, tested on Ruffle Together 1.0.6",
-      "writeup": "games/smileys-war.md"
+      "release": "flash-games f5a0aea: games/smileyswar/SmileysWar_online.swf, Ruffle Together 1.0.6+, verified on 1.0.8",
+      "writeup": "games/smileys-war.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "fireboywatergirl",
@@ -255,7 +270,8 @@
       "qa": "lab-2p",
       "flash_player": "untested",
       "release": "flash-games f1fa444: games/fireboywatergirlforesttemple/FireboyWatergirlForestTemple_online.swf, --coop-keys fireboy-watergirl, tested on Ruffle Together 1.0.3.6 only",
-      "writeup": "games/fireboy-watergirl.md"
+      "writeup": "games/fireboy-watergirl.md",
+      "tested_on": "1.0.3.6"
     },
     {
       "id": "dadnme",
@@ -271,7 +287,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 16ac6ad (1.5): games/dadnme/DadNMe_online.swf, tested up to Ruffle Together 1.0.3.8",
-      "writeup": "games/dad-n-me.md"
+      "writeup": "games/dad-n-me.md",
+      "tested_on": "1.0.3.8"
     },
     {
       "id": "chaosfaction2",
@@ -287,7 +304,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games d19b8af (1.2): games/chaosfaction2/ChaosFaction2_online.swf, tested on Ruffle Together 1.0.5",
-      "writeup": "games/chaos-faction-2.md"
+      "writeup": "games/chaos-faction-2.md",
+      "tested_on": "1.0.5"
     },
     {
       "id": "zombotron",
@@ -303,7 +321,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 5d3265d (1.1): games/zombotron/Zombotron_online.swf, Ruffle Together 1.0.3.8",
-      "writeup": "games/zombotron.md"
+      "writeup": "games/zombotron.md",
+      "tested_on": "1.0.3.8"
     },
     {
       "id": "hobo",
@@ -319,7 +338,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 577cd7c: games/hobo/Hobo_online.swf, checked on Ruffle Together 1.0.3.9 and 1.0.4",
-      "writeup": "games/hobo.md"
+      "writeup": "games/hobo.md",
+      "tested_on": "1.0.4"
     },
     {
       "id": "worldshardestgame",
@@ -335,7 +355,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games c911045 (1.1): games/worldshardestgame/WorldsHardestGame_online.swf, Ruffle Together 1.0.6+",
-      "writeup": "games/worlds-hardest-game.md"
+      "writeup": "games/worlds-hardest-game.md",
+      "tested_on": "1.0.6"
     },
     {
       "id": "electricman2hs",
@@ -351,7 +372,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games cce0737 (1.1): games/electricman2hs/Electricman2HS_online.swf, proven on Ruffle Together 1.0.7",
-      "writeup": "games/electricman-2-hs.md"
+      "writeup": "games/electricman-2-hs.md",
+      "tested_on": "1.0.7"
     },
     {
       "id": "ducklife4",
@@ -367,7 +389,8 @@
       "qa": "none",
       "flash_player": "untested",
       "release": null,
-      "writeup": "games/duck-life-4.md"
+      "writeup": "games/duck-life-4.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "myfriendpedro",
@@ -383,7 +406,8 @@
       "qa": "lab-2p",
       "flash_player": "untested",
       "release": null,
-      "writeup": "games/my-friend-pedro.md"
+      "writeup": "games/my-friend-pedro.md",
+      "tested_on": "1.0.6"
     },
     {
       "id": "madnessprojectnexus",
@@ -399,7 +423,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 7e41e79 (1.4): games/madnessprojectnexus/MadnessProjectNexus_online.swf, --coop-keys stealth-hunter-2, Ruffle Together 1.0.8",
-      "writeup": "games/madness-project-nexus.md"
+      "writeup": "games/madness-project-nexus.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "run2",
@@ -415,7 +440,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 8a4d0b9 (1.0): games/run2/Run2_online.swf, proven on Ruffle Together 1.0.8",
-      "writeup": "games/run-2.md"
+      "writeup": "games/run-2.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "theskullkid",
@@ -431,7 +457,8 @@
       "qa": "lab-2p",
       "flash_player": "untested",
       "release": "flash-games e8db705 (1.0): games/theskullkid/TheSkullkid_online.swf, proven on Ruffle Together 1.0.8",
-      "writeup": "games/the-skullkid.md"
+      "writeup": "games/the-skullkid.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "ultimateflashsonic",
@@ -447,7 +474,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 236472f: games/ultimateflashsonic/UltimateFlashSonic_online.swf, Ruffle Together 1.0.8 (tested only there)",
-      "writeup": "games/ultimate-flash-sonic.md"
+      "writeup": "games/ultimate-flash-sonic.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "flashchess",
@@ -463,7 +491,8 @@
       "qa": "lab-2p",
       "flash_player": "untested",
       "release": "flash-games f41daf4 (1.0): games/flashchess/FlashChess_online.swf, --coop-keys bow-man, Ruffle Together 1.0.8+",
-      "writeup": "games/flash-chess.md"
+      "writeup": "games/flash-chess.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "raze",
@@ -479,7 +508,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games b831626 (1.0): games/raze/Raze_online.swf, --coop-keys gun-mayhem-2, Ruffle Together 1.0.8",
-      "writeup": "games/raze.md"
+      "writeup": "games/raze.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "worldshardestgame2",
@@ -495,7 +525,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 1c1e46d (1.0): games/worldshardestgame2/WorldsHardestGame2_online.swf, --coop-keys gun-mayhem-2, proven on Ruffle Together 1.0.8",
-      "writeup": "games/worlds-hardest-game-2.md"
+      "writeup": "games/worlds-hardest-game-2.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "portalflash",
@@ -511,7 +542,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 73efb1b (1.1; 1.0 was 946dc3a): games/portalflash/PortalFlash_online.swf, --coop-keys gun-mayhem-2, Ruffle Together 1.0.8+",
-      "writeup": "games/portal-flash.md"
+      "writeup": "games/portal-flash.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "strikeforceheroes",
@@ -527,7 +559,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games ae89473 (1.0): games/strikeforceheroes/StrikeForceHeroes_online.swf, --coop-keys gun-mayhem-2, Ruffle Together 1.0.8+",
-      "writeup": "games/strike-force-heroes.md"
+      "writeup": "games/strike-force-heroes.md",
+      "tested_on": "1.0.8"
     },
     {
       "id": "run",
@@ -543,7 +576,8 @@
       "qa": "lab-3p+",
       "flash_player": "untested",
       "release": "flash-games 076481f (1.0): games/run/Run_online.swf, --coop-keys gun-mayhem-2, proven on Ruffle Together 1.0.8",
-      "writeup": "games/run.md"
+      "writeup": "games/run.md",
+      "tested_on": "1.0.8"
     }
   ]
 }

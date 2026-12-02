@@ -16,7 +16,10 @@ DATA = os.path.join(ROOT, "data", "games.json")
 OUT = os.path.join(ROOT, "DIRECTORY.md")
 
 FIELDS = ["id", "game", "developer", "year", "engine", "swf", "path", "players", "sync", "status", "qa",
-          "flash_player", "release", "writeup"]
+          "flash_player", "release", "writeup", "tested_on"]
+# The Ruffle Together build everyone must run today; older builds can't join it.
+CURRENT_RT = "1.0.8"
+VERSION = re.compile(r"^\d+(\.\d+){2,3}$")
 ENGINES = {"AS1", "AS2", "AS3"}
 PATHS = {"local-to-online": "local multiplayer to online", "single-to-coop": "single player to co-op",
          "single-to-versus": "single player to versus", "fix-existing": "fix an existing online mod"}
@@ -63,6 +66,10 @@ def check(d):
         w = g.get("writeup")
         if w and not os.path.exists(os.path.join(ROOT, w)):
             problems.append("%s: writeup %s does not exist" % (where, w))
+        t = str(g.get("tested_on", ""))
+        if not (VERSION.match(t) or t in ("relay mod", "not stated")):
+            problems.append("%s: tested_on is the newest Ruffle Together version it was tested on (like 1.0.8), "
+                            "'relay mod' or 'not stated'" % where)
         for f in ("sync", "game"):
             if "|" in str(g.get(f, "")):
                 problems.append("%s: %s must not contain |" % (where, f))
@@ -77,19 +84,25 @@ def render(d):
         "Every Flash game in this hub: what was done, how it syncs, and how it was proven. Generated from",
         "`data/games.json` by `python tools/directory.py render`; edit the JSON, not this file.",
         "",
-        "| Game | Relay id | Engine | Path | Players | Sync | Status | Proven by | Flash Player | Release |",
-        "|---|---|---|---|---|---|---|---|---|---|",
+        "| Game | Relay id | Engine | Path | Players | Sync | Status | Proven by | Tested on | Flash Player | Release |",
+        "|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for g in games:
         name = g["game"] + (" (%s)" % g["year"] if g.get("year") else "")
         if g.get("writeup"):
             name = "[%s](%s)" % (name, g["writeup"])
         rel = "[download](%s)" % g["release"] if g.get("release") else ""
-        lines.append("| %s | `%s` | %s (SWF %s) | %s | %s | %s | %s | %s | %s | %s |" % (
+        t = g["tested_on"]
+        if VERSION.match(t):
+            t = "Ruffle Together " + t + ("" if t == CURRENT_RT else " (**not tested on %s**)" % CURRENT_RT)
+        lines.append("| %s | `%s` | %s (SWF %s) | %s | %s | %s | %s | %s | %s | %s | %s |" % (
             name, g["id"], g["engine"], g["swf"], PATHS[g["path"]], g["players"], g["sync"], g["status"],
-            QA[g["qa"]], g["flash_player"], rel))
+            QA[g["qa"]], t, g["flash_player"], rel))
     lines += ["", "**Proven by:** %s." % "; ".join("`%s` %s" % kv for kv in QA.items()),
-              "Only `played-online` means two real players on two networks tried it.", ""]
+              "Only `played-online` means two real players on two networks tried it.",
+              "**Tested on:** the newest Ruffle Together build the mod's tests ran on. Everyone in a room must run the same "
+              "build, and %s can't join older ones, so a mod not tested on %s may still work but is unproven there."
+              % (CURRENT_RT, CURRENT_RT), ""]
     return "\n".join(lines)
 
 

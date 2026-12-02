@@ -27,7 +27,8 @@ Turn-based team artillery with sticks (Afro-Ninja, 2007), AS2 SWF 8.
   (room codes and Direct IP) is kept locally.
 - **QA (hub level lab-3p+):** replays; coop-lab 2/3/4 over the relay and direct; 4 players vs CPU; the
   intruder-vs-clean twin proof on the 1.0.3.8 release.
-- **Not proven:** two real PCs; Flash Player 32; windows_lab goes over its late-frame limit at 40 fps (no desync).
+- **Not proven:** anything on Ruffle Together 1.0.8 (today's minimum; last tested on 1.0.3.8, and the SWF and the
+  launcher setting haven't changed since); two real PCs; Flash Player 32; the Turns toggle in the launcher UI; windows_lab goes over its late-frame limit at 40 fps (no desync).
 
 ## Lessons
 - A host option goes in flash-games `info.json` `games.<id>.settings`, and the catalog is rebuilt from that. Read it

@@ -17,7 +17,8 @@ tag with its first and last 999 bytes swapped.
 - **QA:** lab-3p+. Proven on the 1.0.3.7 release exe: `--coop-replay` twice identical; coop-lab with 2, 3 and 4
   players, relay and direct, `desync_at=none` in all 18 results; one-window co-op lab 17/17 (1 player = original,
   slot keys move only their own player).
-- **Not proven:** a friend leaving mid-game, Esc/MENU skipping cutscenes, and solo against the untouched original (all
+- **Not proven:** anything on Ruffle Together 1.0.8 (today's minimum; last checked on the 1.0.3.7 release exe); a
+  friend leaving mid-game, Esc/MENU skipping cutscenes, and solo against the untouched original (all
   on 1.0.3.7); two real PCs.
 - **Limit:** players more than 3 screens apart see black at the far edge.
 
