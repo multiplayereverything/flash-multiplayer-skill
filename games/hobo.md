@@ -13,7 +13,7 @@ Seething Swarm's single-player street brawler (Armor Games, 2008), AS1/AS2 SWF 6
 - **Leaving:** `leave N` removes that player and their HUD.
 - **Lab runs (Ruffle Together 1.0.3.9 and 1.0.4):** solo identical to the original on every frame; replays identical at 2, 3 and 4 players; coop-lab relay and direct in sync; a friend killed after 60 s left the others in sync. Bot runs with a health floor went through levels 1 to 12.1 and 19 to 20.2.
 - **QA:** lab-3p+.
-- **Not proven:** the ending in co-op. The bot can't beat two scripted fights (the bench enemy at 12.1 and the dump-truck boss at 20.2). Nothing in the mod is known to block them. No two-window run, and no two-PC game.
+- **Not proven:** anything on Ruffle Together 1.0.8 (today's minimum; checked only on 1.0.3.9 and 1.0.4, build unchanged since 577cd7c). The ending in co-op. The bot can't beat two scripted fights (the bench enemy at 12.1 and the dump-truck boss at 20.2). Nothing in the mod is known to block them. No two-window run, and no two-PC game.
 - **Limits:** only player 1 triggers the stage-clear walk, as in the game's level script. Enemy numbers and health are the original's.
 - **Open issue:** a downed player's health keeps counting down in the knock-back pose (-1 every 2 frames) and is pinned at 0 until they get up. Cause not found.
 

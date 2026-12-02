@@ -21,7 +21,7 @@ Ant Karlov's single-player action platformer (Armor Games, 2011), AS3 SWF 10 wit
   lab build to the ending twice at each count, all 10 levels, each player taking exits, also with a player leaving on
   level 4; coop-lab relay and direct in sync; two real windows with no desync. A level exit reached by a lab teleport
   hook runs the same path as a real exit (`TriggerSensor`), checked in a replay and in two real windows.
-- **Not proven:** no two-PC game. Friendly fire and bump (host options, off by default) and zoom were checked by
+- **Not proven:** anything on Ruffle Together 1.0.8 (today's minimum; only 1.0.3.8 was tested), no two-PC game. Friendly fire and bump (host options, off by default) and zoom were checked by
   reading the code only.
 - **Limits:** friends' weapons, ammo and coins last for the session; only player 1's are saved. Menus, Space to start a level and pause are the host's.
 

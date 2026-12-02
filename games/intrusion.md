@@ -51,7 +51,7 @@ places, and its enemies are Verlet ragdolls.
 - **More test methods:** a headless session probe (2-4 `--coop-headless` on one port, printing every PC's traces);
   input scripts driving each slot's mouse (`move`/`click X Y slot`); a lab build that logs `SHOT Pn v vx,vy` when a
   slot adds a bullet; `windows_lab` with P2 running off to exercise the zoomed cameras.
-- **Not proven:** levels past 1 in co-op, the final rocket ride for P2-P4, anything after `leave N` (a player who
+- **Not proven:** anything on Ruffle Together 1.0.8 (today's minimum; last tested on 1.0.3.9), levels past 1 in co-op, the final rocket ride for P2-P4, anything after `leave N` (a player who
   leaves just stands still), two real players on two networks.
 
 ## Relay mod (retired): path and sync
