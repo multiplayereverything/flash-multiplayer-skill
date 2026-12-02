@@ -354,9 +354,9 @@
       "status": "released",
       "qa": "lab-3p+",
       "flash_player": "untested",
-      "release": "flash-games c911045 (1.1): games/worldshardestgame/WorldsHardestGame_online.swf, Ruffle Together 1.0.6+",
+      "release": "flash-games c911045 (1.1): games/worldshardestgame/WorldsHardestGame_online.swf, checked on Ruffle Together 1.0.6 and 1.0.8",
       "writeup": "games/worlds-hardest-game.md",
-      "tested_on": "1.0.6"
+      "tested_on": "1.0.8"
     },
     {
       "id": "electricman2hs",

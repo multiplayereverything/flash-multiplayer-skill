@@ -548,6 +548,8 @@ Each one cost a real mod time. The mod it came from is in brackets.
 - Headless Ruffle has no device fonts: a game screen that lays out about 20 000 texts on entry spent 60-150 s on that
   one frame in every headless run, the untouched game too. Before blaming the mod, run the original in the same
   harness, then put a real-window host against a headless friend; give headless runs long timeouts. [Run]
+- Headless logs print "ERROR ruffle_core::html::layout: Fallback font not found" for device-font text. It's harmless:
+  judge a run by its `COOP RESULT` lines, not by ERROR lines. [The World's Hardest Game]
 - Windowed Ruffle Together doesn't stop at `--coop-frames`, so no COOP RESULT appears: judge real-window runs from the
   logs (timing lines, OUT OF SYNC, AVM errors). The untouched game also gets 1-2 late frames while windows open. [Run]
 - A lab switch added to the source changes the release bytes even when it is off: patch lab switches into the
